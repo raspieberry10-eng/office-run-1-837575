@@ -1,0 +1,126 @@
+{
+  "brand": "Sialkot Orthopedic Care",
+  "tagline": "Orthopedic care and appointment requests in Sialkot",
+  "theme": "emerald",
+  "notice": "",
+  "hero": {
+    "title": "Movement matters. Let’s help you take the next step.",
+    "text": "Orthopedic care for adults, athletes, and seniors in Sialkot, with support for joint concerns and bone-related conditions. Send your appointment request online and the clinic will review your details.",
+    "cta": "Make a booking"
+  },
+  "highlights": [
+    {
+      "icon": "🦴",
+      "title": "Orthopedic focus",
+      "text": "Care centered on bones, joints, and mobility concerns for different stages of life."
+    },
+    {
+      "icon": "📅",
+      "title": "Simple booking request",
+      "text": "Choose a date and time that suits you, then send your details to the clinic for review."
+    },
+    {
+      "icon": "🤝",
+      "title": "Care for varied needs",
+      "text": "Support for adults aged 30–60, athletes, and seniors seeking orthopedic attention."
+    }
+  ],
+  "services": [
+    {
+      "icon": "🦵",
+      "title": "Joint care",
+      "text": "Assessment and care for joint discomfort, stiffness, and mobility concerns."
+    },
+    {
+      "icon": "🏃",
+      "title": "Sports injury care",
+      "text": "Orthopedic assessment for athletes dealing with bone, joint, or movement-related injuries."
+    },
+    {
+      "icon": "👴",
+      "title": "Senior orthopedic care",
+      "text": "Care focused on mobility and joint concerns that can affect everyday independence."
+    },
+    {
+      "icon": "🦴",
+      "title": "Bone and fracture care",
+      "text": "Evaluation and orthopedic management of bone injuries and related concerns."
+    },
+    {
+      "icon": "🧍",
+      "title": "Mobility assessment",
+      "text": "Assessment of walking, movement, and physical function to guide an appropriate care plan."
+    },
+    {
+      "icon": "🔁",
+      "title": "Follow-up appointments",
+      "text": "Follow-up visits to review recovery, ongoing symptoms, and next steps in care."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Fill in your details",
+      "text": "Enter your name, phone number, and email for a confirmation."
+    },
+    {
+      "title": "Choose date and time",
+      "text": "Use Choose to select the appointment type, then pick your preferred date and time."
+    },
+    {
+      "title": "Clinic reviews your request",
+      "text": "The owner reviews each request and sets its status; booking is not confirmed until the clinic responds."
+    }
+  ],
+  "about": {
+    "title": "Orthopedic care close to home in Sialkot",
+    "paragraphs": [
+      "Sialkot Orthopedic Care focuses on helping patients with joint, bone, and mobility concerns seek appropriate orthopedic attention. The clinic serves local demand for accessible specialist care without requiring an online account.",
+      "Appointment requests are reviewed by the clinic, which manages their status. For questions about consultation fees or available appointment times, contact the clinic directly."
+    ],
+    "values": [
+      {
+        "icon": "🎯",
+        "title": "Patient-focused care",
+        "text": "Attention is given to each person’s symptoms, mobility concerns, and daily needs."
+      },
+      {
+        "icon": "📋",
+        "title": "Clear coordination",
+        "text": "Appointment requests and patient details are organized so the team can manage the schedule efficiently."
+      },
+      {
+        "icon": "🦿",
+        "title": "Practical recovery focus",
+        "text": "Care planning emphasizes movement, function, and the individual patient’s next steps."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "How do I request an appointment?",
+      "a": "Complete the Make a booking form with your name, phone, Choose selection, date, time, and email, then submit it."
+    },
+    {
+      "q": "Is my appointment confirmed when I submit the form?",
+      "a": "No. The owner reviews each request and sets its status, so wait for confirmation from the clinic."
+    },
+    {
+      "q": "Can I change or cancel my appointment online?",
+      "a": "The website does not offer online changes or cancellations. Contact the clinic directly for assistance."
+    },
+    {
+      "q": "Can I pay consultation fees online?",
+      "a": "Online payment is not available through the booking form. Ask the clinic about consultation fees and payment arrangements."
+    }
+  ],
+  "contact": {
+    "title": "Plan your next visit",
+    "text": "Send your booking request online, and the clinic will review your selected date, time, and details."
+  },
+  "look": "split",
+  "layout": {
+    "n": 1,
+    "hero": "left",
+    "cards": "rows"
+  }
+}
